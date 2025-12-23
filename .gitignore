@@ -1,0 +1,28 @@
+# SuiteCRM Amortization Module
+# Ignore composer dependencies and build artifacts
+vendor/
+composer.lock
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# SuiteCRM
+cache/
+modules/
+custom/
+
+# Project
+.env
+.env.local
